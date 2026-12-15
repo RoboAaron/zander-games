@@ -1,17 +1,24 @@
 const FIELD_SIZE = 3;
 const SPOT_MS = 1100;
-const STORE_KEY = "follow-the-star-v1";
+const STORE_KEY = "follow-the-star-v2";
 const SET_NAME = "Follow the star";
 const HOW_TO = "Tap a picture to keep it. Tap a picture in your book to hear it again.";
+// Said at the start of every retelling. Same truth the last card ends on.
+const BIG_TRUTH = "God loved us, so he sent his Son, Jesus.";
 const BURST_COLORS = ["#ffd166", "#fff6dc", "#8ecae6", "#f7f4ee", "#c8f76b", "#f6a04d"];
 
-// One sitting. Story order is the playback order. Lines are original kid sentences.
+// One sitting. Playback follows this order. One original sentence per picture.
+// Preschool practice is a short story he can retell, with one truth at the start and the end.
+// The last line is the Austin Stone kids phrase for Jesus the Rescuer.
 const CARDS = [
-  { id: "angel", name: "Angel", line: "An angel said Jesus, God's Son forever, would be born." },
+  { id: "mary", name: "Mary", line: "An angel told Mary that Jesus, God's Son forever, would be born." },
+  { id: "joseph", name: "Joseph", line: "An angel told Joseph to take care of Mary and the baby." },
   { id: "journey", name: "Journey", line: "Mary and Joseph went to Bethlehem, and God kept his promise." },
-  { id: "manger", name: "Manger", line: "Jesus, God with us, was born and laid in a manger." },
-  { id: "shepherds", name: "Shepherds", line: "The shepherds heard the angel and went to see the baby." },
-  { id: "star", name: "Star", line: "A star showed the way to Jesus, born just as God promised." },
+  { id: "manger", name: "Manger", line: "Jesus, God with us, was born and laid where the animals eat." },
+  { id: "shepherds", name: "Shepherds", line: "The angel told the shepherds not to be afraid, because Jesus the Rescuer was born." },
+  { id: "praise", name: "Praise", line: "The shepherds found the baby and praised God." },
+  { id: "star", name: "Star", line: "Wise men followed the star and bowed down to worship Jesus." },
+  { id: "rescuer", name: "Rescuer", line: "Jesus is the Rescuer who can bring me to the greatest treasure in the world." },
 ];
 
 const cheerEl = document.getElementById("cheer");
@@ -145,6 +152,7 @@ function playStory(withCheer) {
   if (withCheer) {
     steps.push({ say: "You found the whole story!", show: "You found the whole story!" });
   }
+  steps.push({ say: BIG_TRUTH, show: BIG_TRUTH });
   CARDS.forEach((card) => {
     steps.push({ id: card.id, say: card.line, show: card.line });
   });

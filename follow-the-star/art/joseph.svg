@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img">
+  <title>Joseph</title>
+  <rect width="320" height="240" fill="#1b3a6b"/>
+  <circle cx="48" cy="36" r="2" fill="#fff6dc"/>
+  <circle cx="250" cy="40" r="16" fill="#ffe08a" opacity="0.35"/>
+  <circle cx="250" cy="28" r="8" fill="none" stroke="#ffe08a" stroke-width="3"/>
+  <path d="M238 48 L262 92 L214 92 Z" fill="#fff6dc" stroke="#243044" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="238" cy="46" r="8" fill="#f0c9a0" stroke="#243044" stroke-width="3"/>
+  <rect x="0" y="178" width="320" height="62" fill="#3f8f4a"/>
+  <ellipse cx="168" cy="156" rx="62" ry="28" fill="#8d6a45" stroke="#243044" stroke-width="4"/>
+  <rect x="124" y="168" width="12" height="30" rx="5" fill="#8d6a45" stroke="#243044" stroke-width="4"/>
+  <rect x="186" y="168" width="12" height="30" rx="5" fill="#8d6a45" stroke="#243044" stroke-width="4"/>
+  <circle cx="228" cy="132" r="22" fill="#8d6a45" stroke="#243044" stroke-width="4"/>
+  <rect x="220" y="112" width="8" height="18" rx="3" fill="#5c4030" stroke="#243044" stroke-width="3"/>
+  <ellipse cx="246" cy="138" rx="10" ry="7" fill="#c4a574" stroke="#243044" stroke-width="3"/>
+  <circle cx="232" cy="126" r="3" fill="#243044"/>
+  <path d="M112 150 Q96 132 108 118" fill="none" stroke="#5c4030" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="62" cy="128" r="12" fill="#f0c9a0" stroke="#243044" stroke-width="3"/>
+  <path d="M46 140 L82 140 L76 184 L52 184 Z" fill="#6b3e28" stroke="#243044" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="78" y="146" width="6" height="38" rx="2" fill="#c4a574" stroke="#243044" stroke-width="3"/>
+</svg>
