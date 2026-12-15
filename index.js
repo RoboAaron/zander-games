@@ -12,6 +12,8 @@
     { href: "color-buttons/", name: "Color buttons", emoji: "🎨", tile: "#5a2f4a" },
     { href: "dino-count/", name: "Dino count", emoji: "🦕", tile: "#2f5a37" },
     { href: "dino-tap/", name: "Dino tap", emoji: "🦖", tile: "#1e6f4a" },
+    { href: "follow-the-star/", name: "Follow the star", emoji: "⭐", tile: "#163a62" },
+    { href: "shepherd-count/", name: "Shepherd count", emoji: "🐑", tile: "#6a4a28" },
   ];
 
   function earSvg() {

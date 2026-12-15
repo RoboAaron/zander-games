@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img">
+  <title>Manger</title>
+  <rect width="320" height="240" fill="#5c3317"/>
+  <path d="M16 96 L160 28 L304 96 Z" fill="#8a5a32" stroke="#243044" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="0" y="168" width="320" height="72" fill="#c9844a"/>
+  <polygon points="250,18 258,40 282,40 264,54 270,76 250,62 230,76 236,54 218,40 242,40" fill="#ffe08a" stroke="#243044" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="108" cy="150" rx="54" ry="32" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <rect x="76" y="168" width="12" height="28" rx="5" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <rect x="122" y="168" width="12" height="28" rx="5" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <circle cx="156" cy="132" r="20" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <circle cx="164" cy="128" r="3" fill="#243044"/>
+  <ellipse cx="172" cy="136" rx="6" ry="4" fill="#f3b7c4"/>
+  <ellipse cx="60" cy="128" rx="14" ry="18" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <path d="M214 176 L250 156 L286 176 L270 196 L230 196 Z" fill="#a56b3c" stroke="#243044" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="232" y="158" width="36" height="20" rx="8" fill="#fff" stroke="#243044" stroke-width="4"/>
+  <circle cx="250" cy="156" r="11" fill="#f0c9a0" stroke="#243044" stroke-width="3"/>
+</svg>

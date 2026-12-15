@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img">
+  <title>Angel</title>
+  <rect width="320" height="240" fill="#1b3a6b"/>
+  <circle cx="250" cy="36" r="3" fill="#ffe08a"/>
+  <circle cx="48" cy="28" r="2" fill="#fff6dc"/>
+  <circle cx="280" cy="70" r="2" fill="#fff6dc"/>
+  <rect x="0" y="176" width="320" height="64" fill="#3f8f4a"/>
+  <ellipse cx="118" cy="168" rx="92" ry="22" fill="#2f6e38"/>
+  <ellipse cx="108" cy="150" rx="52" ry="32" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <rect x="78" y="168" width="12" height="28" rx="5" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <rect x="124" y="168" width="12" height="28" rx="5" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <circle cx="154" cy="132" r="20" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <circle cx="162" cy="128" r="3" fill="#243044"/>
+  <ellipse cx="170" cy="136" rx="6" ry="4" fill="#f3b7c4"/>
+  <ellipse cx="62" cy="128" rx="14" ry="18" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <ellipse cx="214" cy="78" rx="28" ry="16" fill="#fff" stroke="#243044" stroke-width="4"/>
+  <ellipse cx="292" cy="78" rx="28" ry="16" fill="#fff" stroke="#243044" stroke-width="4"/>
+  <path d="M236 88 L268 168 L204 168 Z" fill="#fff6dc" stroke="#243044" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="236" cy="78" r="16" fill="#f0c9a0" stroke="#243044" stroke-width="4"/>
+  <circle cx="236" cy="58" r="12" fill="none" stroke="#ffe08a" stroke-width="4"/>
+  <circle cx="231" cy="76" r="2" fill="#243044"/>
+  <circle cx="241" cy="76" r="2" fill="#243044"/>
+  <path d="M230 84 Q236 88 242 84" fill="none" stroke="#243044" stroke-width="2" stroke-linecap="round"/>
+</svg>
