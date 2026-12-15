@@ -3,21 +3,24 @@ const SPOT_MS = 1100;
 const STORE_KEY = "follow-the-star-v2";
 const SET_NAME = "Follow the star";
 const HOW_TO = "Tap a picture to keep it. Tap a picture in your book to hear it again.";
-// Said at the start of every retelling. Same truth the last card ends on.
-const BIG_TRUTH = "God loved us, so he sent his Son, Jesus.";
+// Austin Stone kids truth 4, said at the start of every retelling.
+const BIG_TRUTH = "I am born a sinner, and I need a rescuer.";
+// Austin Stone Advent 2026: he came to save, and he will come again to rule.
+const COMING_AGAIN = "Jesus came to save us, and he will come again to rule over us.";
 const BURST_COLORS = ["#ffd166", "#fff6dc", "#8ecae6", "#f7f4ee", "#c8f76b", "#f6a04d"];
 
-// One sitting. Playback follows this order. One original sentence per picture.
-// Preschool practice is a short story he can retell, with one truth at the start and the end.
-// The last line is the Austin Stone kids phrase for Jesus the Rescuer.
+// One sitting, story order, one sentence each. Lines follow Austin Stone:
+// eternal Son, conceived by the Spirit, promise kept, God with us,
+// the Lord the Rescuer, tell the news, worship the King.
+// The last line is their kids phrase for Jesus the Rescuer.
 const CARDS = [
   { id: "mary", name: "Mary", line: "An angel told Mary that Jesus, God's Son forever, would be born." },
-  { id: "joseph", name: "Joseph", line: "An angel told Joseph to take care of Mary and the baby." },
+  { id: "joseph", name: "Joseph", line: "An angel told Joseph the baby is from the Holy Spirit, and Jesus will save his people." },
   { id: "journey", name: "Journey", line: "Mary and Joseph went to Bethlehem, and God kept his promise." },
   { id: "manger", name: "Manger", line: "Jesus, God with us, was born and laid where the animals eat." },
-  { id: "shepherds", name: "Shepherds", line: "The angel told the shepherds not to be afraid, because Jesus the Rescuer was born." },
-  { id: "praise", name: "Praise", line: "The shepherds found the baby and praised God." },
-  { id: "star", name: "Star", line: "Wise men followed the star and bowed down to worship Jesus." },
+  { id: "shepherds", name: "Shepherds", line: "The angel said do not be afraid, because the Lord, Jesus the Rescuer, is born." },
+  { id: "praise", name: "Praise", line: "The shepherds praised God and told people that Jesus the Rescuer was born." },
+  { id: "star", name: "Star", line: "Wise men followed the star and worshiped Jesus the King." },
   { id: "rescuer", name: "Rescuer", line: "Jesus is the Rescuer who can bring me to the greatest treasure in the world." },
 ];
 
@@ -156,6 +159,7 @@ function playStory(withCheer) {
   CARDS.forEach((card) => {
     steps.push({ id: card.id, say: card.line, show: card.line });
   });
+  steps.push({ say: COMING_AGAIN, show: COMING_AGAIN });
   runSteps(steps);
 }
 
