@@ -3,10 +3,10 @@
 (function (exports) {
   "use strict";
 
-  var PLANE_CACHE = "zander-plane-v6";
+  var PLANE_CACHE = "zander-plane-v7";
   var SAVED_KEY = "zander-plane-saved";
   var AUTOSTART_KEY = "zander-plane-autostart";
-  var GAMES = ["sharks/", "marine/", "stories/", "pokemon/", "dino-count/", "color-buttons/", "dino-tap/"];
+  var GAMES = ["sharks/", "marine/", "stories/", "pokemon/", "dino-count/", "color-buttons/", "dino-tap/", "follow-the-star/", "shepherd-count/"];
   var HTML_PATHS = [
     "index.html",
     "sharks/index.html",
@@ -16,11 +16,14 @@
     "dino-count/index.html",
     "color-buttons/index.html",
     "dino-tap/index.html",
+    "follow-the-star/index.html",
+    "shepherd-count/index.html",
   ];
   var SCRIPT_NAMES = [
     "sharks/game.js",
     "marine/game.js",
     "stories/game.js",
+    "follow-the-star/game.js",
     "pokemon/game.js",
     "dino-tap/main.js",
     "dino-tap/styles.css",
@@ -219,6 +222,9 @@
     });
     storyArtIds(scripts["stories/game.js"] || "").forEach(function (id) {
       urls.push("stories/art/" + id + ".svg");
+    });
+    storyArtIds(scripts["follow-the-star/game.js"] || "").forEach(function (id) {
+      urls.push("follow-the-star/art/" + id + ".svg");
     });
     energySymbols(scripts["pokemon/game.js"] || "").forEach(function (symbol) {
       urls.push("pokemon/energy/" + symbol + ".png");

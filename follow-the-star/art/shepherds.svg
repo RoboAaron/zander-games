@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img">
+  <title>Shepherds</title>
+  <rect width="320" height="240" fill="#1b3a6b"/>
+  <circle cx="160" cy="48" r="28" fill="#ffe08a" opacity="0.35"/>
+  <circle cx="36" cy="32" r="2" fill="#fff6dc"/>
+  <circle cx="286" cy="40" r="2" fill="#ffe08a"/>
+  <rect x="0" y="176" width="320" height="64" fill="#3f8f4a"/>
+  <ellipse cx="150" cy="186" rx="120" ry="18" fill="#2f6e38"/>
+  <ellipse cx="70" cy="158" rx="36" ry="22" fill="#f4f1ea" stroke="#243044" stroke-width="4"/>
+  <circle cx="100" cy="146" r="14" fill="#f4f1ea" stroke="#243044" stroke-width="4"/>
+  <circle cx="105" cy="144" r="2" fill="#243044"/>
+  <ellipse cx="168" cy="150" rx="48" ry="30" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <rect x="140" y="168" width="12" height="26" rx="5" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <rect x="184" y="168" width="12" height="26" rx="5" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <circle cx="210" cy="132" r="18" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <circle cx="216" cy="128" r="3" fill="#243044"/>
+  <ellipse cx="222" cy="136" rx="5" ry="3" fill="#f3b7c4"/>
+  <ellipse cx="128" cy="132" rx="12" ry="16" fill="#f7f4ee" stroke="#243044" stroke-width="4"/>
+  <ellipse cx="248" cy="162" rx="30" ry="18" fill="#e7e2da" stroke="#243044" stroke-width="4"/>
+  <circle cx="274" cy="152" r="12" fill="#e7e2da" stroke="#243044" stroke-width="4"/>
+  <circle cx="278" cy="150" r="2" fill="#243044"/>
+  <circle cx="46" cy="118" r="11" fill="#f0c9a0" stroke="#243044" stroke-width="3"/>
+  <path d="M32 130 L64 130 L58 176 L38 176 Z" fill="#6b3e28" stroke="#243044" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="60" y="128" width="5" height="48" rx="2" fill="#c4a574" stroke="#243044" stroke-width="3"/>
+  <circle cx="286" cy="112" r="11" fill="#f0c9a0" stroke="#243044" stroke-width="3"/>
+  <path d="M272 124 L304 124 L298 172 L278 172 Z" fill="#3d6ea8" stroke="#243044" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="268" y="120" width="5" height="50" rx="2" fill="#c4a574" stroke="#243044" stroke-width="3"/>
+</svg>

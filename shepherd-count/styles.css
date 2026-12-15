@@ -1,0 +1,235 @@
+:root {
+  --bg: #142033;
+  --panel: #1d3148;
+  --text: #f4f7fb;
+  --muted: #b7c6d6;
+  --accent: #ffd166;
+  --grass: #3f8f4a;
+  --grass-dark: #2f6e38;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.game {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(12px, 4vw, 24px);
+  gap: clamp(14px, 4vw, 28px);
+}
+
+.top {
+  text-align: center;
+  width: min(100%, 640px);
+}
+
+.label {
+  margin: 0 0 14px;
+  font-size: clamp(0.95rem, 3.8vw, 1.15rem);
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+#how-to {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.stars {
+  margin: 12px 0 0;
+  min-height: 1.4em;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.field {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: clamp(6px, 2vw, 12px);
+  min-height: clamp(140px, 32vw, 210px);
+  padding: clamp(16px, 4vw, 24px) clamp(12px, 3vw, 18px) clamp(12px, 3vw, 16px);
+  margin: 0 auto 12px;
+  max-width: 100%;
+  background:
+    linear-gradient(180deg, #1b3a6b 0 58%, var(--grass) 58% 78%, var(--grass-dark) 78%);
+  border-radius: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.animal {
+  display: flex;
+  flex: 0 0 auto;
+  animation: pop-in 0.35s ease backwards;
+}
+
+.sheep {
+  width: clamp(76px, 18vw, 112px);
+  height: auto;
+  display: block;
+}
+
+.field.many .sheep {
+  width: clamp(52px, 12vw, 76px);
+}
+
+.baby-btn {
+  flex: 0 0 auto;
+  border: 4px solid var(--accent);
+  background: rgba(255, 209, 102, 0.18);
+  border-radius: 22px;
+  padding: 8px;
+  min-width: 128px;
+  min-height: 128px;
+  cursor: pointer;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.28);
+}
+
+.baby-btn .baby {
+  width: clamp(108px, 28vw, 150px);
+  height: auto;
+  display: block;
+  pointer-events: none;
+}
+
+.baby-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.28);
+}
+
+.baby-btn:focus-visible,
+.num-btn:focus-visible,
+.hear-hint:focus-visible {
+  outline: 3px solid #ffe98a;
+  outline-offset: 3px;
+}
+
+@keyframes pop-in {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.question {
+  margin: 0;
+  font-size: clamp(1.4rem, 6vw, 2rem);
+  font-weight: 800;
+}
+
+.hear-hint {
+  margin-top: 14px;
+  min-height: 48px;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--panel);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.hear-hint:active {
+  transform: scale(0.98);
+}
+
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: clamp(8px, 2vw, 12px);
+  width: min(100%, 520px);
+}
+
+.numpad[hidden] {
+  display: none;
+}
+
+.num-btn {
+  aspect-ratio: 1;
+  min-height: clamp(64px, 16vw, 88px);
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: clamp(1.4rem, 5vw, 1.9rem);
+  font-weight: 800;
+  color: var(--text);
+  background: linear-gradient(180deg, #3d4e68 0%, #2a384c 100%);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25), 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.num-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+.num-btn.wrong {
+  animation: shake 0.45s ease;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-7px);
+  }
+  40% {
+    transform: translateX(7px);
+  }
+  60% {
+    transform: translateX(-5px);
+  }
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+.num-btn:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.cheer {
+  min-height: 2.5em;
+  margin: 0;
+  font-size: clamp(1.2rem, 5vw, 1.65rem);
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  max-width: 640px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animal,
+  .num-btn.wrong {
+    animation: none;
+  }
+}

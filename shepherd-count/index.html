@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Shepherd count</title>
+    <link rel="stylesheet" href="../shared/kids.css?v=3" />
+    <link rel="stylesheet" href="styles.css?v=1" />
+  </head>
+  <body>
+    <main class="game" aria-label="Shepherd count">
+      <div class="kids-topbar" id="kids-topbar"></div>
+      <header class="top">
+        <p class="label" id="how-to">
+          <span class="how-to-text">Count the sheep. Then tap the baby.</span>
+        </p>
+        <div class="field" id="field" aria-hidden="true"></div>
+        <p class="question" id="question" aria-live="polite">How many?</p>
+        <button type="button" class="hear-hint" id="hear-hint">Hear hint</button>
+        <p class="stars" id="stars" aria-live="polite"></p>
+      </header>
+
+      <div class="numpad" id="numpad" role="group" aria-label="Pick a number"></div>
+
+      <p class="cheer" id="cheer" aria-live="polite"></p>
+    </main>
+    <script src="../shared/kids.js?v=4"></script>
+    <script src="game.js?v=1"></script>
+  </body>
+</html>
