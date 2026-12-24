@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+  <title>jonah fish</title>
+<rect width="320" height="240" fill="#2f6fa0"/><path d="M0 30 Q40 18 80 30 T160 30 T240 30 T320 30 V240 H0 Z" fill="#245a86"/><ellipse cx="170" cy="130" rx="78" ry="42" fill="#3d8ec4" stroke="#243044" stroke-width="4"/><polygon points="100,130 52,94 52,166" fill="#3d8ec4" stroke="#243044" stroke-width="4" stroke-linejoin="round"/><circle cx="206" cy="122" r="6" fill="#fff" stroke="#243044" stroke-width="3"/><circle cx="208" cy="122" r="3" fill="#243044"/><path d="M220 138 Q232 146 220 152" fill="none" stroke="#243044" stroke-width="3"/><path d="M160 90 Q180 68 198 92" fill="#2f6fa0" stroke="#243044" stroke-width="3"/>
+</svg>

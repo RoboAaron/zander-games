@@ -3,15 +3,16 @@
 (function (exports) {
   "use strict";
 
-  var PLANE_CACHE = "zander-plane-v9";
+  var PLANE_CACHE = "zander-plane-v10";
   var SAVED_KEY = "zander-plane-saved";
   var AUTOSTART_KEY = "zander-plane-autostart";
-  var GAMES = ["sharks/", "marine/", "stories/", "pokemon/", "dino-count/", "color-buttons/", "dino-tap/", "follow-the-star/", "shepherd-count/"];
+  var GAMES = ["sharks/", "marine/", "stories/", "bible-spotter/", "pokemon/", "dino-count/", "color-buttons/", "dino-tap/", "follow-the-star/", "shepherd-count/"];
   var HTML_PATHS = [
     "index.html",
     "sharks/index.html",
     "marine/index.html",
     "stories/index.html",
+    "bible-spotter/index.html",
     "pokemon/index.html",
     "dino-count/index.html",
     "color-buttons/index.html",
@@ -23,6 +24,7 @@
     "sharks/game.js",
     "marine/game.js",
     "stories/game.js",
+    "bible-spotter/game.js",
     "follow-the-star/game.js",
     "pokemon/game.js",
     "dino-tap/main.js",
@@ -105,6 +107,23 @@
     var match;
     while ((match = card.exec(text))) out.push(match[1]);
     while ((match = icon.exec(text))) out.push(match[1]);
+    return out;
+  }
+
+  // Main picture plus scene pictures named in bible-spotter/game.js.
+  function bibleArtPaths(text) {
+    var out = [];
+    var re = /slug:\s*"([^"]+)",\s*name:\s*"[^"]*",\s*group:\s*"[^"]*",\s*scenes:\s*\[([^\]]*)\]/g;
+    var match;
+    while ((match = re.exec(text))) {
+      var slug = match[1];
+      out.push("bible-spotter/art/" + slug + ".svg");
+      var sceneRe = /"([^"]+)"/g;
+      var scene;
+      while ((scene = sceneRe.exec(match[2]))) {
+        out.push("bible-spotter/art/" + slug + "-" + scene[1] + ".svg");
+      }
+    }
     return out;
   }
 
@@ -222,6 +241,9 @@
     });
     storyArtIds(scripts["stories/game.js"] || "").forEach(function (id) {
       urls.push("stories/art/" + id + ".svg");
+    });
+    bibleArtPaths(scripts["bible-spotter/game.js"] || "").forEach(function (path) {
+      urls.push(path);
     });
     storyArtIds(scripts["follow-the-star/game.js"] || "").forEach(function (id) {
       urls.push("follow-the-star/art/" + id + ".svg");

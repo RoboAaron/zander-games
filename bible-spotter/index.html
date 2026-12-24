@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Bible spotter</title>
+    <link rel="stylesheet" href="../shared/kids.css?v=3" />
+    <link rel="stylesheet" href="styles.css?v=2" />
+  </head>
+  <body>
+    <main class="game" aria-label="Bible spotting game">
+      <div class="kids-topbar" id="kids-topbar"></div>
+      <header class="top">
+        <p class="label" id="how-to">
+          <span class="how-to-text">Tap a Bible friend to find them. Tap a friend in your book to hear stories and see pictures.</span>
+        </p>
+        <p class="cheer" id="cheer" aria-live="polite">Go find some Bible friends!</p>
+        <p class="spoken" id="spoken" aria-live="polite"></p>
+        <p class="progress" id="progress" aria-live="polite"></p>
+        <div class="controls">
+          <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true"></button>
+        </div>
+      </header>
+
+      <div class="field" id="field" role="group" aria-label="Bible friends to find"></div>
+
+      <section class="logbook" aria-labelledby="logbook-heading">
+        <div class="logbook-head">
+          <h2 id="logbook-heading">My Bible friend book</h2>
+          <button class="reset-btn" id="reset-btn" type="button">Start over</button>
+        </div>
+        <ul class="caught-list" id="caught-list"></ul>
+      </section>
+    </main>
+    <script src="../shared/kids.js?v=4"></script>
+    <script src="game.js?v=1"></script>
+  </body>
+</html>
