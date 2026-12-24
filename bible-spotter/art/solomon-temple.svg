@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img">
   <title>solomon temple</title>
-<rect width="320" height="240" fill="#9fd8f5"/><rect x="0" y="186" width="320" height="54" fill="#e6c36a"/><rect x="48" y="78" width="224" height="108" fill="#e8d7b0" stroke="#243044" stroke-width="4"/><polygon points="40,78 160,28 280,78" fill="#d9a441" stroke="#243044" stroke-width="4" stroke-linejoin="round"/><rect x="70" y="96" width="22" height="90" fill="#f3e6c4" stroke="#243044" stroke-width="3"/><rect x="228" y="96" width="22" height="90" fill="#f3e6c4" stroke="#243044" stroke-width="3"/><rect x="138" y="128" width="44" height="58" fill="#8a5a32" stroke="#243044" stroke-width="3"/>
+  <defs>
+    <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec8f0"/><stop offset="1" stop-color="#d7f1ff"/></linearGradient>
+    <linearGradient id="skyEve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset="1" stop-color="#ffe3b0"/></linearGradient>
+    <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14264a"/><stop offset="1" stop-color="#2d4d7a"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d8ec4"/><stop offset="1" stop-color="#1f5f8a"/></linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dcc6a"/><stop offset="1" stop-color="#3f8f45"/></linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d48a"/><stop offset="1" stop-color="#d4b05a"/></linearGradient>
+  </defs>
+<rect width="640" height="480" fill="url(#skyDay)"/><path d="M0 370 Q160 352 320 370 T640 370 V480 H0 Z" fill="url(#sand)"/><rect x="120" y="150" width="400" height="200" fill="#e8d7b0" stroke="#2a2430" stroke-width="5"/><polygon points="100,150 320,60 540,150" fill="#d9a441" stroke="#2a2430" stroke-width="5" stroke-linejoin="round"/><rect x="150" y="180" width="36" height="170" fill="#f3e6c4" stroke="#2a2430" stroke-width="3"/><rect x="454" y="180" width="36" height="170" fill="#f3e6c4" stroke="#2a2430" stroke-width="3"/><rect x="286" y="250" width="68" height="100" fill="#8a5a32" stroke="#2a2430" stroke-width="4"/><circle cx="320" cy="118" r="16" fill="#ffe066" stroke="#2a2430" stroke-width="3"/>
 </svg>

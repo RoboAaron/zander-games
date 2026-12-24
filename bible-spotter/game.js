@@ -608,11 +608,11 @@ function randomInt(min, max) {
 }
 
 function artUrl(person) {
-  return `art/${person.slug}.svg`;
+  return `art/${person.slug}.svg?v=2`;
 }
 
 function sceneUrl(person, scene) {
-  return `art/${person.slug}-${scene}.svg`;
+  return `art/${person.slug}-${scene}.svg?v=2`;
 }
 
 function cancelSpeech() {

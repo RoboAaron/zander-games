@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img">
   <title>nehemiah walls</title>
-<rect width="320" height="240" fill="#f6d48a"/><rect x="0" y="186" width="320" height="54" fill="#e6c36a"/><rect x="30" y="100" width="260" height="86" fill="#c9b89a" stroke="#243044" stroke-width="3"/><rect x="140" y="140" width="40" height="46" fill="#8a5a32" stroke="#243044" stroke-width="3"/>
+  <defs>
+    <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec8f0"/><stop offset="1" stop-color="#d7f1ff"/></linearGradient>
+    <linearGradient id="skyEve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset="1" stop-color="#ffe3b0"/></linearGradient>
+    <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14264a"/><stop offset="1" stop-color="#2d4d7a"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d8ec4"/><stop offset="1" stop-color="#1f5f8a"/></linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dcc6a"/><stop offset="1" stop-color="#3f8f45"/></linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d48a"/><stop offset="1" stop-color="#d4b05a"/></linearGradient>
+  </defs>
+<rect width="640" height="480" fill="url(#skyEve)"/><path d="M0 380 Q160 362 320 380 T640 380 V480 H0 Z" fill="url(#sand)"/><rect x="50" y="160" width="540" height="180" fill="#c9b89a" stroke="#2a2430" stroke-width="4"/><path d="M50 160 H590" stroke="#a89878" stroke-width="2"/><path d="M50 188 H590" stroke="#a89878" stroke-width="2"/><path d="M50 216 H590" stroke="#a89878" stroke-width="2"/><path d="M50 244 H590" stroke="#a89878" stroke-width="2"/><path d="M50 272 H590" stroke="#a89878" stroke-width="2"/><path d="M50 300 H590" stroke="#a89878" stroke-width="2"/><rect x="286" y="250" width="68" height="90" fill="#8a5a32" stroke="#2a2430" stroke-width="3"/>
 </svg>
