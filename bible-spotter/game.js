@@ -719,9 +719,25 @@ function celebrateAll() {
   }
 }
 
+function cardNotes(person) {
+  return CARD_NOTES[person.slug] || null;
+}
+
+function noteLines(person) {
+  const notes = cardNotes(person);
+  if (!notes) return [];
+  return [notes.when, notes.where, `This story is in ${notes.passage}.`];
+}
+
+function sceneNotes(person, scene) {
+  const notes = cardNotes(person);
+  return notes && notes.scenes ? notes.scenes[scene] : null;
+}
+
 function speakAll(person) {
   const lines = [person.name, `This is from ${GROUPS[person.group].name}.`];
   person.facts.forEach((f) => lines.push(f));
+  noteLines(person).forEach((f) => lines.push(f));
   speakQueue(lines);
 }
 
@@ -889,12 +905,16 @@ function buildModal() {
       <button class="modal-hear" type="button">${SPEAKER_SVG}<span>Hear everything</span></button>
       <button class="modal-fact" type="button">${SPEAKER_SVG}<span>Hear a fact</span></button>
       <div class="modal-section">
+        <h3>When and where</h3>
+        <ul class="fact-list note-list"></ul>
+      </div>
+      <div class="modal-section">
         <h3>Scenes and events</h3>
         <div class="gallery"></div>
       </div>
       <div class="modal-section">
         <h3>Stories to hear</h3>
-        <ul class="fact-list"></ul>
+        <ul class="fact-list story-list"></ul>
       </div>
     </div>`;
   document.body.appendChild(overlay);
@@ -908,6 +928,7 @@ function buildModal() {
       <button class="lightbox-close" type="button" data-lb-close aria-label="Close picture">&times;</button>
       <img class="lightbox-img" alt="" draggable="false" />
       <p class="lightbox-credit"></p>
+      <ul class="fact-list lightbox-facts"></ul>
     </div>`;
   document.body.appendChild(lightbox);
 
@@ -922,11 +943,13 @@ function buildModal() {
     groupName: overlay.querySelector(".modal-group .group-name"),
     hear: overlay.querySelector(".modal-hear"),
     factBtn: overlay.querySelector(".modal-fact"),
-    facts: overlay.querySelector(".fact-list"),
+    facts: overlay.querySelector(".story-list"),
+    notes: overlay.querySelector(".note-list"),
     gallery: overlay.querySelector(".gallery"),
     lightbox,
     lightImg: lightbox.querySelector(".lightbox-img"),
     lightCredit: lightbox.querySelector(".lightbox-credit"),
+    lightFacts: lightbox.querySelector(".lightbox-facts"),
     lightClose: lightbox.querySelector(".lightbox-close"),
   };
 
@@ -943,19 +966,31 @@ function buildModal() {
   });
 }
 
+function addFactRow(list, text, onSay) {
+  const li = document.createElement("li");
+  li.className = "fact-item";
+  li.append(makeSayButton("Hear this fact", onSay));
+  const span = document.createElement("span");
+  span.className = "fact-text";
+  span.textContent = text;
+  li.append(span);
+  li.addEventListener("click", onSay);
+  list.append(li);
+  return li;
+}
+
 function fillFacts(person) {
   modalEls.facts.replaceChildren();
   person.facts.forEach((fact, i) => {
-    const li = document.createElement("li");
-    li.className = "fact-item";
+    const li = addFactRow(modalEls.facts, fact, () => speakFact(person, i));
     li.dataset.index = String(i);
-    li.append(makeSayButton("Hear this fact", () => speakFact(person, i)));
-    const span = document.createElement("span");
-    span.className = "fact-text";
-    span.textContent = fact;
-    li.append(span);
-    li.addEventListener("click", () => speakFact(person, i));
-    modalEls.facts.append(li);
+  });
+}
+
+function fillNotes(person) {
+  modalEls.notes.replaceChildren();
+  noteLines(person).forEach((line) => {
+    addFactRow(modalEls.notes, line, () => speak(line));
   });
 }
 
@@ -994,19 +1029,29 @@ function renderGallery(person) {
     cap.textContent = label;
     btn.append(img, cap);
     btn.addEventListener("click", () => {
-      openLightbox(sceneUrl(person, scene), label, person);
-      speak(label);
+      openLightbox(sceneUrl(person, scene), label, person, scene);
     });
     modalEls.gallery.appendChild(btn);
   });
 }
 
-function openLightbox(src, label, person) {
+function openLightbox(src, label, person, scene) {
   modalEls.lightImg.src = src;
   modalEls.lightImg.alt = `${label} with ${person.name}`;
   modalEls.lightCredit.textContent = label;
+  modalEls.lightFacts.replaceChildren();
+  const notes = sceneNotes(person, scene);
+  const spoken = [label];
+  if (notes) {
+    const lines = [notes.where, `This picture is in ${notes.passage}.`].concat(notes.lines || []);
+    lines.forEach((line) => {
+      addFactRow(modalEls.lightFacts, line, () => speak(line));
+      spoken.push(line);
+    });
+  }
   modalEls.lightbox.hidden = false;
   modalEls.lightClose.focus();
+  speakQueue(spoken);
 }
 
 function closeLightbox() {
@@ -1032,12 +1077,13 @@ function openInfo(person) {
   modalEls.hear.onclick = () => speakAll(person);
   modalEls.factBtn.onclick = () => cycleFact(person);
   fillFacts(person);
+  fillNotes(person);
   renderGallery(person);
   modalEls.overlay.hidden = false;
   document.body.classList.add("modal-open");
   modalEls.card.scrollTop = 0;
   modalEls.close.focus();
-  speakQueue([person.name, person.facts[0]]);
+  speakQueue([person.name, person.facts[0]].concat(noteLines(person)));
   factIndex = 0;
   highlightFact(0);
 }

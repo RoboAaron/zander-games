@@ -3,7 +3,7 @@
 (function (exports) {
   "use strict";
 
-  var PLANE_CACHE = "zander-plane-v11";
+  var PLANE_CACHE = "zander-plane-v12";
   var SAVED_KEY = "zander-plane-saved";
   var AUTOSTART_KEY = "zander-plane-autostart";
   var GAMES = ["sharks/", "marine/", "stories/", "bible-spotter/", "pokemon/", "dino-count/", "color-buttons/", "dino-tap/", "follow-the-star/", "shepherd-count/"];
